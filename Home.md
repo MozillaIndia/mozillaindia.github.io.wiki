@@ -13,4 +13,5 @@ India specific functional areas based group:
 - :blue_heart: [Localization]
 - :earth_americas: [Privacy & Policy]
 - :man::rocket: [SuMo]
+- :bug::mag:  [Quality Assurance](https://t.me/MozIndia_QA)
 
