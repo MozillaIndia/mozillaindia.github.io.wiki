@@ -19,5 +19,5 @@ Telegram channel : Most of the channels are open in case its invite only will sh
 - 🦀 Rust [Abhiram](https://t.me/abhi12ravi) , [Jeyesh](https://t.me/jayeshkattar) 
 - :sunglasses: WebVR  [Bhuvana](https://t.me/kbmfsa)
 - :bug::mag:  Quality Assurance [Adam](https://t.me/Iam_amdadam )
-- :earth_americas: Privacy & Policy - [Ranjith](https://t.me/RanjithRajV) [Anivar](https://t.me/anivar)
+- :earth_americas: Privacy & Policy - [Ranjith](https://t.me/RanjithRajV), [Anivar](https://t.me/anivar)
 
