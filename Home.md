@@ -20,4 +20,4 @@ Telegram channel : Most of the channels are open in case its invite only will sh
 - :sunglasses: WebVR  [Bhuvana](https://t.me/kbmfsa), [Shagufta](https://t.me/shaguftaa)
 - :bug::mag:  Quality Assurance [Adam](https://t.me/Iam_amdadam )
 - :earth_americas: Privacy & Policy - [Ranjith](https://t.me/RanjithRajV), [Anivar](https://t.me/anivar)
-- DeepSpeech and Common Voice - [Shagufta](https://t.me/shaguftaa), 
+- Deep Speech and Common Voice - [Shagufta](https://t.me/shaguftaa), 
