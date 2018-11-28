@@ -1,1 +1,1 @@
-This page can be used for the contributors around Tamilnadu. [Yet to be updated]
+This page can be used for the contributors around Tamilnadu. [Yet to be updated after check whether we need regional based pages.]
