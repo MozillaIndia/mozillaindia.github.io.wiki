@@ -5,13 +5,19 @@ This page is dedicated for sharing the list of telegram group maintained by Cont
 Telegram channel : Most of the channels are open in case its invite only will share the Point of contact.
 [MozillaIN](https://t.me/MozillaIN) 
 
-India specific functional areas based group:
+# India specific functional areas based group:
 
 - 🦊 [WebExtension](https://t.me/addonsindia)
 - 🦀[Rust](https://t.me/RustIndia)
 - :sunglasses: [WebVR](https://t.me/WebVRIndia)
-- :blue_heart: [Localization]
 - :earth_americas: [Privacy & Policy]
-- :man::rocket: [SuMo]
 - :bug::mag:  [Quality Assurance](https://t.me/MozIndia_QA)
+
+# Some of contributors Who can be contacted
+
+- 🦊 WebExtension [Viswaprasath](https://t.me/iamvp7) , [Santhosh](https://t.me/isantoshv) , [Jyotsna](https://t.me/jenal)
+- 🦀 Rust [Abhiram](https://t.me/abhi12ravi) , [Jeyesh](https://t.me/jayeshkattar) 
+- :sunglasses: WebVR  [Bhuvana](https://t.me/kbmfsa)
+- :bug::mag:  Quality Assurance [Adam](https://t.me/Iam_amdadam )
+- :earth_americas: Privacy & Policy - [Ranjith](https://t.me/RanjithRajV) [Anivar](https://t.me/anivar)
 
