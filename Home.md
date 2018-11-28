@@ -17,7 +17,7 @@ Telegram channel : Most of the channels are open in case its invite only will sh
 
 - 🦊 WebExtension [Viswaprasath](https://t.me/iamvp7) , [Santhosh](https://t.me/isantoshv) , [Jyotsna](https://t.me/jenal)
 - 🦀 Rust [Abhiram](https://t.me/abhi12ravi) , [Jeyesh](https://t.me/jayeshkattar) 
-- :sunglasses: WebVR  [Bhuvana](https://t.me/kbmfsa)
+- :sunglasses: WebVR  [Bhuvana](https://t.me/kbmfsa), [Shagufta](https://t.me/shaguftaa)
 - :bug::mag:  Quality Assurance [Adam](https://t.me/Iam_amdadam )
 - :earth_americas: Privacy & Policy - [Ranjith](https://t.me/RanjithRajV), [Anivar](https://t.me/anivar)
 
