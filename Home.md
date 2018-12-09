@@ -10,7 +10,6 @@ Telegram channel: Most of the channels are open in case its invite-only will sha
 - 🦊 [WebExtension](https://t.me/addonsindia)
 - 🦀[Rust](https://t.me/RustIndia)
 - :sunglasses: [WebVR](https://t.me/WebVRIndia)
-- :earth_americas: [Privacy & Policy]
 - :bug::mag:  [Quality Assurance](https://t.me/MozIndia_QA)
 
 # Some of the contributors Who can be contacted for
